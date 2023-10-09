@@ -1,0 +1,1 @@
+https://nadezhdachaplygina.github.io/IP/Lab_2/journal.html
